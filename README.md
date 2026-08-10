@@ -1,4 +1,4 @@
-## **Algoritmos e Estruturas de Dados II - Trabalho Prático (Parte II)
+## **Algoritmos e Estruturas de Dados II - Trabalho Prático (Parte II)**
 Este repositório contém a implementação do Trabalho Prático - Parte II da disciplina de Algoritmos e Estruturas de Dados II. O projeto aborda a manipulação, geração de partições e ordenação externa de grandes volumes de dados em arquivos binários, utilizando a entidade Pokemon como base.
 
 ## **Funcionalidades**
